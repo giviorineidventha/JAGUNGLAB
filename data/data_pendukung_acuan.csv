@@ -1,0 +1,21 @@
+Variabel,Tahun,Nilai,Satuan,Peran,Sumber,Catatan
+Produktivitas_BPS_KabMalang,2015,54.64,Kw/ha,kalibrasi_validasi,"BPS Kab. Malang (file BPS kelompok, sama dengan script model)","2015 dan 2016 bernilai identik: cek ke publikasi BPS"
+Produktivitas_BPS_KabMalang,2016,54.64,Kw/ha,kalibrasi_validasi,"BPS Kab. Malang (file BPS kelompok, sama dengan script model)","Identik dengan 2015: cek ke publikasi BPS"
+Produktivitas_BPS_KabMalang,2017,64.36,Kw/ha,kalibrasi_validasi,"BPS Kab. Malang (file BPS kelompok, sama dengan script model)",
+Produktivitas_BPS_KabMalang,2018,63.58,Kw/ha,kalibrasi_validasi,"BPS Kab. Malang (file BPS kelompok, sama dengan script model)",
+Produktivitas_BPS_KabMalang,2019,63.84,Kw/ha,kalibrasi_validasi,"BPS Kab. Malang (file BPS kelompok, sama dengan script model)",
+LAI_maks,,3.91,m2/m2,validasi_silang,"Sheet parameter kelompok (disebut di komentar script model)","Konfirmasi sumber jurnal; nilai satu angka untuk satu musim"
+Proporsi_daun_atas_tanah,,0.124,-,validasi_silang,"Sheet parameter kelompok (komentar script model)","Dinormalkan tanpa malai, rambut, kelobot; fraksi bobot kering atas tanah saat panen"
+Proporsi_batang_atas_tanah,,0.313,-,validasi_silang,"Sheet parameter kelompok (komentar script model)","Idem"
+Proporsi_biji_atas_tanah,,0.563,-,validasi_silang,"Sheet parameter kelompok (komentar script model)","Idem (setara indeks panen atas tanah)"
+Produktivitas_KabMalang_Kementan,2012,5.5,t/ha,kewajaran,"Kementan 2017, dikutip Herlina & Prasetyorini (2020) JIPI 25(1):118-128, hal. 119","Di luar periode cuaca 2015-2019; hanya pembanding level"
+Produktivitas_KabMalang_Kementan,2013,5.4,t/ha,kewajaran,"Idem","Idem"
+Produktivitas_KabMalang_Kementan,2014,5.8,t/ha,kewajaran,"Idem","Idem"
+Produktivitas_Nasional,2015,5.18,t/ha,kewajaran,"Herlina & Prasetyorini (2020) JIPI 25(1), hal. 119","Rata-rata nasional"
+Produktivitas_Nasional,2016,5.31,t/ha,kewajaran,"Idem","Rata-rata nasional"
+Produktivitas_Jatim,2015,50.5,Kw/ha,kewajaran,"BPS Jawa Timur, angka tetap produksi padi dan palawija 2015","PERKIRAAN: diturunkan dari persen perubahan, bukan angka langsung; cek publikasi BPS"
+Produktivitas_UjiLapang,,,t/ha,kewajaran,"[ISI SENDIRI] hasil uji varietas/penelitian di Malang","Tambahkan baris sendiri: Tahun, Nilai, Sumber"
+Kebutuhan_air_jagung_min,,100,mm/bulan,info,"BBPPT 2008, dikutip Herlina & Prasetyorini (2020)","Tidak dipakai script; pembanding ETc musiman"
+Kebutuhan_air_jagung_maks,,140,mm/bulan,info,"Idem","Idem"
+Jendela_tanam_Karangploso,,,-,info,"Herlina & Prasetyorini (2020), dekade 2008-2017","Tanam sekitar Feb dasarian II sampai Jul dasarian I; dipakai untuk membaca uji sensitivitas tanggal tanam"
+Suhu_optimum_tumbuh,,,-,info,"BBPPT 2008, dikutip Herlina & Prasetyorini (2020)","21-34 C (rujukan lain 21-28 C)"
